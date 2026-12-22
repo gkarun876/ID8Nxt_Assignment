@@ -1,0 +1,37 @@
+# Dependencies and generated output
+node_modules/
+target/
+dist/
+coverage/
+.vite/
+.cache/
+
+# Local IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime logs and crash dumps
+logs/
+*.log
+hs_err_pid*
+replay_pid*
+*.pid
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Temporary editor files
+*.swp
+*.swo
+*~
